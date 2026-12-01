@@ -1,0 +1,6 @@
+{
+  "lr": 0.001,
+  "trainable_blocks": -1,
+  "dropout": 0.5,
+  "batch_size": 64
+}

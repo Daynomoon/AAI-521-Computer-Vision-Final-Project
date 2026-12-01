@@ -1,0 +1,27 @@
+{
+  "accuracy": 0.9774346793349169,
+  "precision_macro": 0.9696679065374836,
+  "recall_macro": 0.9567117294849852,
+  "f1_macro": 0.9599764478838246,
+  "precision_weighted": 0.9785006374835938,
+  "recall_weighted": 0.9774346793349169,
+  "f1_weighted": 0.9770249421385392,
+  "test_loss": 0.10964697599411011,
+  "n_test": 12630,
+  "total_params": 2313067,
+  "trainable_params": 2278955,
+  "epochs_run": 24,
+  "best_epoch": 19,
+  "train_seconds": 2307.424147129059,
+  "ms_per_image": 0.6810143177035491,
+  "image_size": [
+    128,
+    128
+  ],
+  "params": {
+    "lr": 0.001,
+    "trainable_blocks": -1,
+    "dropout": 0.5,
+    "batch_size": 64
+  }
+}
