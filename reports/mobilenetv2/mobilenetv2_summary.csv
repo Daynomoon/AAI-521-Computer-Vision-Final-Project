@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,total_params,trainable_params,epochs_run,train_seconds,ms_per_image
+MobileNetV2 (fine-tuned),0.9774346793349169,0.9696679065374836,0.9567117294849852,0.9599764478838246,2313067,2278955,24,2307,0.68

@@ -104,3 +104,22 @@ Google Colab will be used for developing and training the models, while GitHub w
 ## Academic Use
 
 This repository is intended for academic use as part of the University of San Diego's Master of Science in Applied Artificial Intelligence program.
+
+## Repository Structure
+
+- `AI_521_Final_Project_7_1_GTSRB_.ipynb`: dataset preparation and exploratory data analysis
+- `02_Custom_CNN_Development_and_Evaluation.ipynb`: custom CNN
+- `notebooks/03_MobileNetV2_Development_and_Evaluation.ipynb`: MobileNetV2 transfer learning
+- `src/mobilenetv2/`: MobileNetV2 code (data loading, model, training, metrics, robustness tests, plots)
+- `scripts/`: command line versions of the MobileNetV2 tuning and final run
+- `tests/`: tests for the MobileNetV2 code (`python -m pytest tests`)
+- `reports/mobilenetv2/`: MobileNetV2 results and report draft
+- `requirements.txt`: packages needed for the MobileNetV2 code
+
+## Running MobileNetV2
+
+Open `notebooks/03_MobileNetV2_Development_and_Evaluation.ipynb` in Colab with a GPU runtime and run all cells. The notebook uses the split files from `GTSRB_Preprocessing_Outputs.zip` and the same brightness, motion blur, and noise settings as the custom CNN notebook, so both models are scored on the same images.
+
+## AI Disclosure
+
+AI tools were used for spell check, grammar, and code comments only.
