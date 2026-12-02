@@ -3,7 +3,7 @@
 **Course:** AAI-521: Computer Vision  
 **Program:** Master of Science in Applied Artificial Intelligence  
 **University:** University of San Diego (USD)  
-**Project Status:** In Progress
+**Project Status:** completd
 
 ## Project Overview
 
