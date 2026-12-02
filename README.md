@@ -165,12 +165,18 @@ This repository is intended for academic use as part of the University of San Di
 
 ## Repository Structure
 
-- `Final_Combined_Project_GTSRB.ipynb`: final integrated notebook
-  containing all project components and comparative analysis.
-- `Custom_CNN_Outputs.zip`: trained CNN models, training
-  histories, evaluation metrics, and robustness results.
-- `GTSRB_Preprocessing_Outputs.zip`: dataset splits,
-  preprocessing settings, and exploratory visualizations.
+- `Final_Combined_Project_GTSRB.ipynb`: final integrated notebook containing all project components and comparative analysis.
+- `AI_521_Final_Project_7_1_GTSRB_.ipynb`: dataset preparation and exploratory data analysis.
+- `02_Custom_CNN_Development_and_Evaluation.ipynb`: custom CNN development and evaluation.
+- `notebooks/03_MobileNetV2_Development_and_Evaluation.ipynb`: MobileNetV2 transfer learning and evaluation.
+- `Custom_CNN_Outputs.zip`: trained CNN models, training histories, evaluation metrics, and robustness results.
+- `GTSRB_Preprocessing_Outputs.zip`: dataset splits, preprocessing settings, and exploratory visualizations.
+- `src/mobilenetv2/`: MobileNetV2 code for data loading, model development, training, metrics, robustness tests, and plots.
+- `scripts/`: command-line versions of the MobileNetV2 tuning and final run.
+- `tests/`: tests for the MobileNetV2 code (`python -m pytest tests`).
+- `reports/mobilenetv2/`: MobileNetV2 experimental results and report draft.
+- `requirements.txt`: packages needed for the MobileNetV2 code.
+- `README.md`: project overview, experimental results, repository documentation, and execution instructions.
 
   ## Running the Final Project
 
