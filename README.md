@@ -30,7 +30,6 @@ testing, and comparative analysis.
 
 [View Final Combined Notebook](Final_Combined_Project_GTSRB.ipynb)
 
-[Open in Google Colab](https://colab.research.google.com/github/Daynomoon/AAI-521-Computer-Vision-Final-Project/blob/main/Final_Combined_Project_GTSRB.ipynb)
 
 ## Dataset
 
