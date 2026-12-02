@@ -22,6 +22,16 @@ The project will also examine how reduced lighting, motion blur, and image noise
 - Zinah Othman
 - Christina Sadiq
 
+## Final Project Notebook
+
+The final combined notebook integrates dataset preparation,
+custom CNN development, MobileNetV2 development, robustness
+testing, and comparative analysis.
+
+[View Final Combined Notebook](Final_Combined_Project_GTSRB.ipynb)
+
+[Open in Google Colab](https://colab.research.google.com/github/Daynomoon/AAI-521-Computer-Vision-Final-Project/blob/main/Final_Combined_Project_GTSRB.ipynb)
+
 ## Dataset
 
 **German Traffic Sign Recognition Benchmark (GTSRB)**
@@ -37,7 +47,16 @@ The dataset includes:
 - 43 traffic sign classes
 - Images with varying sizes, lighting conditions, and viewing angles
 
-The original training dataset will be divided into training and validation sets, while the official test dataset will be kept separate for final evaluation.
+The original training dataset was divided into training and
+validation sets using a group-aware splitting approach,
+while the official test dataset was kept separate for
+final evaluation.
+
+The final dataset splits were:
+
+- Training: 30,869 images
+- Validation: 8,340 images
+- Testing: 12,630 images
 
 ## Project Components
 
@@ -84,6 +103,45 @@ Both models will be compared based on:
 
 The final comparison will identify which model performs better under normal and challenging conditions and discuss the reasons for the differences.
 
+## Final Results
+
+### Clean Test Performance
+
+| Metric | Custom CNN | MobileNetV2 |
+|---|---:|---:|
+| Accuracy | 97.24% | 97.74% |
+| Macro Precision | 97.02% | 96.97% |
+| Macro Recall | 95.94% | 95.67% |
+| Macro F1-Score | 96.38% | 96.00% |
+
+### Robustness Performance
+
+| Condition | Custom CNN | MobileNetV2 |
+|---|---:|---:|
+| Clean Images | 97.24% | 97.74% |
+| Reduced Brightness | 95.26% | 97.31% |
+| Motion Blur | 95.47% | 96.29% |
+| Gaussian Noise | 36.43% | 28.48% |
+
+### Model Complexity
+
+| Metric | Custom CNN | MobileNetV2 |
+|---|---:|---:|
+| Total Parameters | 428,779 | 2,313,067 |
+| Epochs Completed | 30 | 24 |
+| Training Time (min) | 28.95 | 38.46 |
+
+### Key Findings
+
+MobileNetV2 achieved higher clean test accuracy and better
+performance under reduced brightness and motion blur.
+The custom CNN achieved a higher macro F1-score, greater
+resistance to Gaussian noise, and fewer parameters.
+
+Both models demonstrated significant sensitivity to Gaussian
+noise. Differences in preprocessing, training configurations,
+and model selection criteria limit direct architectural
+comparisons.
 
 ## Technologies
 
@@ -107,14 +165,41 @@ This repository is intended for academic use as part of the University of San Di
 
 ## Repository Structure
 
-- `AI_521_Final_Project_7_1_GTSRB_.ipynb`: dataset preparation and exploratory data analysis
-- `02_Custom_CNN_Development_and_Evaluation.ipynb`: custom CNN
-- `notebooks/03_MobileNetV2_Development_and_Evaluation.ipynb`: MobileNetV2 transfer learning
-- `src/mobilenetv2/`: MobileNetV2 code (data loading, model, training, metrics, robustness tests, plots)
-- `scripts/`: command line versions of the MobileNetV2 tuning and final run
-- `tests/`: tests for the MobileNetV2 code (`python -m pytest tests`)
-- `reports/mobilenetv2/`: MobileNetV2 results and report draft
-- `requirements.txt`: packages needed for the MobileNetV2 code
+- `Final_Combined_Project_GTSRB.ipynb`: final integrated notebook
+  containing all project components and comparative analysis.
+- `Custom_CNN_Outputs.zip`: trained CNN models, training
+  histories, evaluation metrics, and robustness results.
+- `GTSRB_Preprocessing_Outputs.zip`: dataset splits,
+  preprocessing settings, and exploratory visualizations.
+
+  ## Running the Final Project
+
+1. Open `Final_Combined_Project_GTSRB.ipynb` in Google Colab.
+2. Select a GPU runtime.
+3. Keep the following training controls set to False:
+
+   - RETRAIN_CNN = False
+   - RETRAIN_MOBILENET = False
+
+4. Run all notebook cells in order.
+
+The notebook automatically clones the project repository,
+downloads the dataset, prepares the dataset splits, loads
+saved experimental results, and generates the final model
+comparisons.
+
+The custom CNN checkpoint supports independent reevaluation.
+MobileNetV2 displays previously saved experimental results
+when retraining is disabled.
+
+To train either model again, set its corresponding training
+control to True.
+
+### Reproducibility Note
+
+The MobileNetV2 trained checkpoint is not currently included
+in the repository. Independent MobileNetV2 reevaluation
+requires the original checkpoint or model retraining.
 
 ## Running MobileNetV2
 
